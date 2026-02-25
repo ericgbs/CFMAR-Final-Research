@@ -1,0 +1,17 @@
+# env / caches
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+
+# outputs / artifacts
+outputs/
+*.png
+*.pdf
+
+# editor
+.vscode/
+
+# data (commit only if small + allowed)
+data/
